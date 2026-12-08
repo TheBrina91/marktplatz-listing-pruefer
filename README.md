@@ -45,6 +45,19 @@ Hinweis: Die Prüfziffer findet Tippfehler. Ob eine EAN bei GS1 registriert ist,
 - Keine Bibliotheken, keine Daten werden gesendet, alles läuft lokal im Browser
 - Hell- und Dunkelmodus, funktioniert auf Handy und Desktop
 
+## Mit KI erstellt
+Dieses Projekt ist mit Unterstützung von KI-Werkzeugen entstanden. Idee, Anforderungen, Tests und die Entscheidung, was übernommen wird, liegen bei mir.
+
+## Datenschutz
+- Keine Cookies, kein Tracking, keine Werbung, keine Anmeldung.
+- Keine Verbindung zu fremden Servern: Schriften und Code liegen direkt im Projekt.
+- Deine Eingaben bleiben in deinem Browser und werden nirgendwohin gesendet.
+- Die Seite wird über GitHub Pages bereitgestellt. Beim Aufruf verarbeitet GitHub technisch nötige Daten wie die IP-Adresse. Details: [GitHub-Datenschutzerklärung](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
+
+## Urheberrecht
+Alle Grafiken werden im Code erzeugt. Es werden keine fremden Bilder, Musikstücke, Logos oder Schriften ohne passende Lizenz verwendet. Die Schriften stehen unter der SIL Open Font License.
+Amazon, Kaufland, eBay und WooCommerce werden nur genannt, um zu beschreiben, wofür das Tool gedacht ist. Es besteht keine Verbindung zu diesen Unternehmen.
+
 ## Mitwirkende
 - Sabrina Preuß (@TheBrina91): Idee, fachliche Anforderungen, Umsetzung
 
