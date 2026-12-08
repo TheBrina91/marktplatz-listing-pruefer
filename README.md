@@ -2,13 +2,19 @@
 
 Ein Web-Tool, das Produktdaten vor dem Upload auf Marktplätze wie Amazon, Kaufland, eBay oder WooCommerce prüft. Es läuft direkt im Browser, ohne Installation.
 
-**➡️ Live ausprobieren:** [thebrina91.github.io/marktplatz-listing-pruefer](https://thebrina91.github.io/marktplatz-listing-pruefer/)
+**Live ausprobieren:** [thebrina91.github.io/marktplatz-listing-pruefer](https://thebrina91.github.io/marktplatz-listing-pruefer/)
+
+## Warum ich das gebaut habe
+Ich bin Kauffrau im E-Commerce mit Schwerpunkt Produktdatenpflege und Marktplatzanbindung. Abgelehnte Listings kosten Zeit. Die häufigsten Fehler (falsche EAN, zu lange Titel, Werbewörter) lassen sich aber vorher prüfen.
+
+## Ziel und Ergebnis
+Fehler finden, bevor der Marktplatz sie findet. Ergebnis: ein Tool, das ein Listing in Sekunden bewertet und genau sagt, was zu ändern ist.
 
 ## Was das Tool prüft
 
 | Feld | Prüfung |
 |---|---|
-| **Produkttitel** | Länge (ideal 40–80 Zeichen), Werbewörter wie „versandkostenfrei“ oder „Bestseller“, Sonderzeichen `! ? €`, Wörter in GROSSBUCHSTABEN (Abkürzungen wie IP54, LED, USB sind erlaubt) |
+| **Produkttitel** | Länge (ideal 40 bis 80 Zeichen), Werbewörter wie „versandkostenfrei“ oder „Bestseller“, Sonderzeichen `! ? €`, Wörter in GROSSBUCHSTABEN (Abkürzungen wie IP54, LED, USB sind erlaubt) |
 | **EAN / GTIN-13** | Erkennt interne Artikelnummern (SKU), prüft die Länge und rechnet die GS1-Prüfziffer nach. Bei einem Tippfehler zeigt es die richtige Prüfziffer an. |
 | **Bulletpoints** | Mindestens 3 Punkte, jeder höchstens 200 Zeichen |
 | **Preis** | Gültige Zahl größer als 0 |
@@ -39,12 +45,8 @@ Hinweis: Die Prüfziffer findet Tippfehler. Ob eine EAN bei GS1 registriert ist,
 - Keine Bibliotheken, keine Daten werden gesendet, alles läuft lokal im Browser
 - Hell- und Dunkelmodus, funktioniert auf Handy und Desktop
 
-## Hintergrund
-
-Ich bin Kauffrau im E-Commerce mit Schwerpunkt Produktdatenpflege und Marktplatzanbindung. Das Tool bildet Prüfungen ab, die ich aus der täglichen Arbeit mit Kaufland, eBay und WooCommerce kenne.
-
-**Sabrina Preuß** · Dortmund
+## Mitwirkende
+- Sabrina Preuß (@TheBrina91): Idee, fachliche Anforderungen, Umsetzung
 
 ## Lizenz
-
-© 2026 Sabrina Preuß. Alle Rechte vorbehalten. Der Code darf angesehen, aber ohne meine Zustimmung nicht kopiert, verändert oder kommerziell genutzt werden. Details in der Datei [LICENSE](LICENSE).
+© 2026 Sabrina Preuß. Alle Rechte vorbehalten. Ansehen und Testen sind erlaubt, alles andere nur mit meiner Zustimmung. Details in der Datei [LICENSE](LICENSE).
